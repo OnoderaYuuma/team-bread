@@ -18,8 +18,13 @@ p{
     font-size: 16px;
 }
 
+.caption{
+    border: 5px solid #dda66b;
+}
+
 .price{
     font-size: 20px;
+    text-align: right;
 }
 
 .header{
@@ -30,5 +35,5 @@ p{
 .image{
     max-width: 100%;
     height: auto;
-    justify-content: center;
 }
+
