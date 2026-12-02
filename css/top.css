@@ -41,3 +41,56 @@ body {
     /* 文字色が目立つ背景色を設定 */
     background-color: rgba(255, 255, 255, 0.3);
 }
+html {
+    background-color: #fff8ed;
+}
+/* ナビ */
+#nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* flex-direction: column; */
+    margin: 50px 5%;
+}
+#nav .container {
+    width: 30%;
+    height: 300px;
+    background-color: #bb7945;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 12px;
+}
+#nav svg {
+    color: #fff8ed;
+    width: 80px;
+    height: 80px;
+}
+#nav .container-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+    padding: 10px;
+    color: #fff8ed;
+}
+#nav .container-description {
+    font-size: 14px;
+    margin: 0;
+    padding: 10px;
+    color: #fff8ed;
+}
+#nav .button {
+    text-decoration: none;
+    background-color: #fff8ed;
+    color: #70452d;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+#nav .button:hover {
+    padding: 14px 30px;
+    transition: 0.2s;
+}
+#nav .button span {
+    margin-left: 10px;
+}
