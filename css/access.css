@@ -2,6 +2,12 @@ body {
     background-color: #FFF8ED;
 }
 
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
 main h1 {
     text-align: center;
     font-size: 40px;
