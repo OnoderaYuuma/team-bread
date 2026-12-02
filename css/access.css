@@ -31,7 +31,7 @@ main h1 {
 }
 
 /*map画像がエリアからはみ出さないようにする設定*/
-.accessmap-area img {
+.accessmap-area iframe {
     width: 100%;  /*50%のエリアいっぱいに画像を広げる*/
     height: 100%;  /*高さを文章エリアと揃える*/
     object-fit: cover;  /*画像の枠を保ったまま枠を埋める*/
