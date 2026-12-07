@@ -59,8 +59,8 @@ h1 {
 }
 
 .ranking-img {
-    width: 180px;
-    height: 130px;
+    width: 220px;
+    height: 150px;
     object-fit: cover;
     border-radius: 10px;
     flex-shrink: 0;
@@ -94,12 +94,33 @@ h1 {
 @media (max-width: 600px) {
     .ranking-item {
         flex-direction: column;
-        
+        padding: 24px 12px;
+    }
+    
+    h1 {
+        font-size: 30px;
+    }
+
+    .ranking-info h2{
+        font-size: 24px;
+    }
+
+    .price{
+        font-size: 14px;
+    }
+
+    .description{
+        font-size: 18px;
+        line-height: 1.8;
     }
 
     .ranking-img {
         width: 100%;
-        height: 180px;
+        height: 210px;
+    }
+
+    .ranking-badge{
+        font-size: 13px;
     }
 }
 
