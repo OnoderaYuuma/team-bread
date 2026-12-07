@@ -79,6 +79,7 @@ html {
     margin: 0;
     padding: 10px;
     color: #fff8ed;
+    text-align: center;
 }
 #nav .button {
     text-decoration: none;
