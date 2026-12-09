@@ -5,6 +5,18 @@ h1 {
     font-size: 40px;
 }
 
+
+.todaysbread-caption h2{
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 0;
+}
+
+.todaysbread-caption p{
+    text-align: center;
+    font-size: 16px;
+}
+
 .container {
     width: 90%;
     max-width: 720px;
@@ -125,5 +137,117 @@ h1 {
 }
 
 
+ 
+/* 今日のパン・その他のパン */
+.todaysbread-caption {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
 
+/* 英語の見出し */
+.section-subtitle {
+    font-size: 18px;
+    color: #b87945;
+    margin-bottom: 5px;
+}
+
+/* セクション見出し */
+.todaysbread-caption h2 {
+    color: #70452d;
+    margin-bottom: 15px;
+}
+
+/* 説明文 */
+.todaysbread-caption p {
+    color: #70452d;
+    line-height: 1.6;
+}
+
+/* 横スクロールギャラリー(別課題から引用) */
+.gallery-wrapper {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    cursor: grab;
+    padding-bottom: 5px;
+    user-select: none;
+}
+
+.gallery-wrapper::-webkit-scrollbar {
+    display: none;
+}
+
+.gallery-wrapper:active {
+    cursor: grabbing;
+}
+
+/* ギャラリー項目 */
+.gallery-item {
+    flex: 0 0 320px;
+    height: 250px;
+    user-select: none;
+    scroll-snap-align: start;
+}
+
+/* 画像を囲む部分 */
+.gallery-image-wrapper {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+/* パンの画像 */
+.todaysbread-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 今日のパンへのリンク */
+.todaysbread-link {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.todaysbread-link h3 {
+    color: #70452d;
+}
+
+.todaysbread-link a {
+    color: #b87945;
+    text-decoration: none;
+}
+
+.todaysbread-link a:hover {
+    color: #946038;
+    text-decoration: underline;
+}
+
+/* レスポンシブ対応（画像表示を横長に表示） */
+@media screen and (max-width: 600px) {
+    .todaysbread-caption {
+        width: 90%;
+    }
+
+    .gallery-wrapper {
+        gap: 12px;
+    }
+
+    .gallery-item {
+        flex: 0 0 75%;
+        height: 200px;
+    }
+
+    .todaysbread-link h3 {
+        font-size: 18px;
+    }
+}
 
