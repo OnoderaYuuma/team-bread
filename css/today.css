@@ -1,3 +1,9 @@
+body{
+  font-family: "Kiwi Maru", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
 /*ロゴの色・下線設定*/
 title{  
     text-decoration: none;
