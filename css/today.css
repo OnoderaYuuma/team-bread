@@ -1,5 +1,20 @@
+/*ロゴの色・下線設定*/
+title{  
+    text-decoration: none;
+    text-decoration-color: #fff;
+}
+
+/*内容を中央揃えに*/
+main{   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/*文字の大きさ指定*/
 h1{
     font-size: 40px;
+
 }
 
 h2{
@@ -18,22 +33,30 @@ p{
     font-size: 16px;
 }
 
+/*線表示*/
+hr{
+    width: 90vw;
+}
+
+/*見出しの囲い*/
 .caption{
     border: 5px solid #dda66b;
 }
 
+/*商品価格の文字色変更*/
 .price{
     font-size: 20px;
     text-align: right;
 }
 
+/*ヘッダーを画面上部に固定*/
 .header{
     position:sticky;
     top: 0;
 }
 
+/*画像の大きさ指定*/
 .image{
-    max-width: 100%;
+    max-width: 80vw;
     height: auto;
 }
-
