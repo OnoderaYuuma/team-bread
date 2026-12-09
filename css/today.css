@@ -47,6 +47,7 @@ hr{
 /*見出しの囲い*/
 .caption{
     border: 5px solid #dda66b;
+    border-radius: 10px;
 }
 
 /*商品価格の文字色変更*/
