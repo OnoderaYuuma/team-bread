@@ -57,3 +57,40 @@ main h1 {
     color: #70452D;
     font-size: 16px;
 }
+
+/*レスポンシブ対応*/
+@media screen and (max-width: 600px) {
+    main h1 {
+        font-size: 34px;
+    }
+
+    .acsess-container {
+        flex-direction: column;  /*横並びから縦並びへ変更*/
+        width: auto;  /*固定幅(1000px等)を解除*/
+        margin-left: 20px;  /*左の外側の余白*/
+        margin-right: 20px;  /*右の外側の余白*/
+    }
+
+    .accessmap-area,
+    .accessinfo-area {
+        width: 100%;  /*縦幅を100%にして上下に積む*/
+    }
+
+    .accessmap-area iframe {
+        height: 300px;  /*縦並びにすると高さがつぶれやすいため、
+                        スマホの高さを指定*/
+    }
+
+    .accessmap-info {
+        padding: 24px 20px;  /*スマホ画面に合わせて内側の余白を調節*/
+    }
+
+    .accessmap-area h2 {
+        font-size: 24px;
+    }
+
+    .accessinfo-area p {
+        font-size: 14px;
+    }
+
+}
