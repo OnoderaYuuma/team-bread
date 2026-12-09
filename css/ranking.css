@@ -17,12 +17,6 @@ h1 {
     font-size: 16px;
 }
 
-.todaysbread-caption h1{
-    text-align: center;
-    font-size: 40px;
-    margin-top: 0;
-}
-
 .container {
     width: 90%;
     max-width: 720px;
@@ -193,7 +187,7 @@ h1 {
     cursor: grabbing;
 }
 
-/* ギャラリー各項目 */
+/* ギャラリー項目 */
 .gallery-item {
     flex: 0 0 320px;
     height: 250px;
@@ -217,7 +211,7 @@ h1 {
     display: block;
 }
 
-/* 今日のパンへのリンク部分 */
+/* 今日のパンへのリンク */
 .todaysbread-link {
     margin-top: 30px;
     text-align: center;
@@ -237,7 +231,7 @@ h1 {
     text-decoration: underline;
 }
 
-/* スマートフォン対応 */
+/* レスポンシブ対応（画像表示を横長に表示） */
 @media screen and (max-width: 600px) {
     .todaysbread-caption {
         width: 90%;
